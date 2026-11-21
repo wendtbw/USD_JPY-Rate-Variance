@@ -5,7 +5,7 @@ class Colors:
     RESET = '\033[0m'  # Resets text back to default color white
 
 current_rate = float(input("Please enter the current USD/JPY rate: "))
-funds = float(input("Please enter the amount of funds: "))
+funds = float(input("Please enter the amount of funds in USD: "))
 
 print()  #empty line for spacing
 
